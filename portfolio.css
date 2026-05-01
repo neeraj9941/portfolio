@@ -357,7 +357,7 @@ svg {
 .proof-preview img {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 10;
+  height: 108px;
   border-radius: 6px;
   object-fit: cover;
   object-position: top left;
@@ -687,6 +687,9 @@ svg {
 
 .new-automation.is-illustrative {
   pointer-events: none;
+  border: 1px solid rgba(255, 76, 0, 0.5);
+  color: #ffd7c6;
+  background: rgba(255, 76, 0, 0.12);
 }
 
 .mini-pipeline {
@@ -875,6 +878,7 @@ svg {
 
 .panel-note {
   color: #dce2eb;
+  justify-content: flex-start;
 }
 
 .panel-note svg {
@@ -1436,6 +1440,10 @@ svg {
     grid-template-columns: 112px minmax(0, 1fr);
     gap: 12px;
     margin-bottom: 26px;
+  }
+
+  .proof-preview img {
+    height: 88px;
   }
 
   .proof-preview strong {
